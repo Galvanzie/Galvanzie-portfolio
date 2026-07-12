@@ -4,18 +4,18 @@ import { ArrowUpRight } from 'lucide-react';
 import Lightbox from './Lightbox';
 
 const projects = [
-  { id: 1, src: '/galvanzie-portfolio/thumb-01.jpg', title: 'Thumbnail Design', span: 'md:col-span-2 md:row-span-2' },
-  { id: 2, src: '/galvanzie-portfolio/thumb-02.jpg', title: 'Brand Visual' },
-  { id: 3, src: '/galvanzie-portfolio/thumb-03.jpg', title: 'Creator Thumbnail' },
-  { id: 4, src: '/galvanzie-portfolio/thumb-04.jpg', title: 'Content Strategy' },
-  { id: 5, src: '/galvanzie-portfolio/thumb-05.jpg', title: 'Channel Identity', span: 'md:col-span-2' },
-  { id: 6, src: '/galvanzie-portfolio/thumb-06.jpg', title: 'Thumbnail Series' },
-  { id: 7, src: '/galvanzie-portfolio/thumb-07.jpg', title: 'Visual Design' },
-  { id: 8, src: '/galvanzie-portfolio/thumb-08.jpg', title: 'Brand System' },
-  { id: 9, src: '/galvanzie-portfolio/thumb-09.jpg', title: 'Before & After' },
-  { id: 10, src: '/galvanzie-portfolio/thumb-10.jpg', title: 'Motion Graphics' },
-  { id: 11, src: '/galvanzie-portfolio/thumb-11.jpg', title: 'Design Showcase' },
-  { id: 12, src: '/galvanzie-portfolio/thumb-12.jpg', title: 'Thumbnail Work', span: 'md:col-span-2' },
+  { id: 1, src: '/Galvanzie-portfolio/thumb-01.jpg', title: 'Thumbnail Design', span: 'md:col-span-2 md:row-span-2' },
+  { id: 2, src: '/Galvanzie-portfolio/thumb-02.jpg', title: 'Brand Visual' },
+  { id: 3, src: '/Galvanzie-portfolio/thumb-03.jpg', title: 'Creator Thumbnail' },
+  { id: 4, src: '/Galvanzie-portfolio/thumb-04.jpg', title: 'Content Strategy' },
+  { id: 5, src: '/Galvanzie-portfolio/thumb-05.jpg', title: 'Channel Identity', span: 'md:col-span-2' },
+  { id: 6, src: '/Galvanzie-portfolio/thumb-06.jpg', title: 'Thumbnail Series' },
+  { id: 7, src: '/Galvanzie-portfolio/thumb-07.jpg', title: 'Visual Design' },
+  { id: 8, src: '/Galvanzie-portfolio/thumb-08.jpg', title: 'Brand System' },
+  { id: 9, src: '/Galvanzie-portfolio/thumb-09.jpg', title: 'Before & After' },
+  { id: 10, src: '/Galvanzie-portfolio/thumb-10.jpg', title: 'Motion Graphics' },
+  { id: 11, src: '/Galvanzie-portfolio/thumb-11.jpg', title: 'Design Showcase' },
+  { id: 12, src: '/Galvanzie-portfolio/thumb-12.jpg', title: 'Thumbnail Work', span: 'md:col-span-2' },
 ];
 
 const Gallery = () => {
