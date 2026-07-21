@@ -18,6 +18,9 @@ const projects = [
   { id: 12, src: '/Galvanzie-portfolio/thumb-12.jpg', title: 'Thumbnail Work', span: 'md:col-span-2' },
   { id: 13, src: '/Galvanzie-portfolio/thumb-13.jpg', title: 'KFC Brand Design' },
   { id: 14, src: '/Galvanzie-portfolio/thumb-14.jpg', title: 'Thumbnail Design' },
+  { id: 15, src: '/Galvanzie-portfolio/thumb-15.jpg', title: 'Thumbnail Design' },
+  { id: 16, src: '/Galvanzie-portfolio/thumb-16.jpg', title: 'Brand Visual' },
+  { id: 17, src: '/Galvanzie-portfolio/thumb-17.jpg', title: 'Creator Thumbnail' },
 ];
 
 const Gallery = () => {
